@@ -411,6 +411,17 @@
   .ticker-item:hover { text-decoration: underline; }
   .ticker-x { font-size: 14px; font-weight: 900; }
   .ticker-dot { font-size: 8px; opacity: 0.5; }
+  .ticker-ca { background: rgba(200,255,0,0.12); border: 1px solid rgba(200,255,0,0.3); color: var(--neon) !important; letter-spacing: 1.5px; font-size: 10px; padding: 0 20px; transition: background 0.2s; }
+  .ticker-ca:hover { background: rgba(200,255,0,0.25); }
+
+  /* CA BOX */
+  .ca-box { background: var(--card); border: 1px solid var(--border); }
+  .ca-label { font-size: 9px; letter-spacing: 4px; color: var(--neon); text-transform: uppercase; font-weight: 800; padding: 10px 16px 0; }
+  .ca-row { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; gap: 12px; cursor: pointer; transition: background 0.2s; }
+  .ca-row:hover { background: rgba(200,255,0,0.05); }
+  .ca-addr { font-size: 11px; color: var(--white); letter-spacing: 1px; font-family: 'Space Mono', monospace; word-break: break-all; line-height: 1.6; }
+  .ca-copy { font-size: 9px; font-weight: 700; letter-spacing: 3px; color: var(--neon); border: 1px solid var(--neon); padding: 6px 12px; white-space: nowrap; flex-shrink: 0; text-transform: uppercase; transition: all 0.15s; }
+  .ca-row:hover .ca-copy { background: var(--neon); color: var(--black); }
 </style>
 </head>
 <body>
@@ -424,6 +435,8 @@
     <a href="https://x.com/Lumiobotfun" target="_blank" rel="noopener" class="ticker-item"><span class="ticker-x">𝕏</span> Join us on X · @Lumiobotfun<span class="ticker-dot">★</span></a>
     <a href="https://x.com/Lumiobotfun" target="_blank" rel="noopener" class="ticker-item"><span class="ticker-x">𝕏</span> Follow @Lumiobotfun for updates<span class="ticker-dot">★</span></a>
     <a href="https://x.com/Lumiobotfun" target="_blank" rel="noopener" class="ticker-item"><span class="ticker-x">𝕏</span> Join us on X · @Lumiobotfun<span class="ticker-dot">★</span></a>
+    <span class="ticker-item ticker-ca" onclick="navigator.clipboard.writeText('dZ4oVmkqPgfm2EDuDt1myGZaCsbmyBG7LxpCtmxEASY');this.textContent='CA: Copied! ✓';setTimeout(()=>this.textContent='CA: dZ4oVmkq...mxEASY',1800)" title="Click to copy contract address" style="cursor:pointer;">CA: dZ4oVmkq...mxEASY</span>
+    <span class="ticker-item ticker-ca" onclick="navigator.clipboard.writeText('dZ4oVmkqPgfm2EDuDt1myGZaCsbmyBG7LxpCtmxEASY');this.textContent='CA: Copied! ✓';setTimeout(()=>this.textContent='CA: dZ4oVmkq...mxEASY',1800)" title="Click to copy contract address" style="cursor:pointer;">CA: dZ4oVmkq...mxEASY</span>
   </div>
 </div>
 
@@ -491,6 +504,17 @@
       ⚠ Token launch details will be announced soon. Always verify official sources before participating in any token sale.
     </p>
   </div>
+</div>
+
+
+<!-- CA BOX IN HERO -->
+<div class="ca-box" style="margin-top:32px;opacity:0;animation:up 0.7s ease 0.65s forwards;position:relative;z-index:1;max-width:520px;">
+  <div class="ca-label">CONTRACT ADDRESS · $LUMIOBOT</div>
+  <div class="ca-row" onclick="navigator.clipboard.writeText('dZ4oVmkqPgfm2EDuDt1myGZaCsbmyBG7LxpCtmxEASY');document.getElementById('ca-copied').style.opacity='1';setTimeout(()=>document.getElementById('ca-copied').style.opacity='0',2000)" title="Click to copy">
+    <span class="ca-addr">dZ4oVmkqPgfm2EDuDt1myGZaCsbmyBG7LxpCtmxEASY</span>
+    <span class="ca-copy">COPY</span>
+  </div>
+  <div id="ca-copied" style="font-size:9px;color:var(--neon);letter-spacing:3px;text-transform:uppercase;padding:6px 0 0;opacity:0;transition:opacity 0.3s;">✓ Copied to clipboard</div>
 </div>
 
 <!-- HOW IT WORKS -->
